@@ -1,0 +1,16 @@
+This is a placeholder for the water_fill.riv file.
+
+To create the actual water-fill animation:
+
+1. Download and install Rive (https://rive.app/)
+2. Create a new file with a blue circle
+3. Add a water fill animation that fills the circle from bottom to top
+4. Export as water_fill.riv
+5. Place it in this assets/animations/ folder
+
+The animation should:
+- Start with an empty blue circle
+- Fill with teal water from bottom to top
+- Have smooth wave effects at the water surface
+- Take about 2 seconds to complete
+- Use the state machine named "WaterFill"

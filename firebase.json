@@ -1,0 +1,32 @@
+{
+  "functions": {
+    "source": "functions"
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "carsplashwash-10c46",
+          "appId": "1:156369502830:android:7b9d4c27f3ceadcdeb1c7f",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "carsplashwash-10c46",
+          "configurations": {
+            "android": "1:156369502830:android:7b9d4c27f3ceadcdeb1c7f",
+            "ios": "1:156369502830:ios:62567b1277b7f4aaeb1c7f",
+            "macos": "1:156369502830:ios:62567b1277b7f4aaeb1c7f",
+            "web": "1:156369502830:web:370409ae75dba1e2eb1c7f",
+            "windows": "1:156369502830:web:4fcea8398fafcfdeeb1c7f"
+          }
+        }
+      }
+    }
+  }
+}

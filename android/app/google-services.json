@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "156369502830",
+    "project_id": "carsplashwash-10c46",
+    "storage_bucket": "carsplashwash-10c46.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:156369502830:android:7b9d4c27f3ceadcdeb1c7f",
+        "android_client_info": {
+          "package_name": "com.example.prime_wash_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "156369502830-j82oldt1imstmvag8vj2iigpne237att.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.prime_wash_app",
+            "certificate_hash": "a1b2c3d4e5f61234567890abcdef1234567890ab"
+          }
+        },
+        {
+          "client_id": "156369502830-d0ii1pm7fnchbpcgtghbd9ni8u620mi4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsGRqx8rjpTu9xd_imdWXJVwrw2VaOe3U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "156369502830-d0ii1pm7fnchbpcgtghbd9ni8u620mi4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "156369502830-uv64uaq7dm2kka83b76j60rj78d4aumk.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.primeWashApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
